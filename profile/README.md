@@ -1,7 +1,7 @@
-#Daniel-Pow-Apps
+# Daniel-Pow-Apps
 
 
-##Hi There ! 👋
+## Hi There ! 👋
 
 Welcome To Daniel-Pow-Apps !
 I am a developer currently in the Western Europe, trying to make open-source apps for daily use.
