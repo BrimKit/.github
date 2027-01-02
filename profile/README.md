@@ -1,23 +1,25 @@
 # [BrimKit](https://brimkit.github.io)
 
-## Hi there! 👋
+## Hi There! 👋
 
 Welcome to the BrimKit organisation!
 
-## About me
+## About Me:
 
 I'm [Daniel Pow](https://daniel-pow.github.io), the owner of this organisation. I'm a developer based in Western Europe, building open-source apps for everyday use.
 
-## What I've built
+## What I've Built:
 
 I've only just started my coding journey, so there's one public project so far:
 
 **BrimKit** is an all-in-one music practice app with a metronome, tuner, practice tracker, voice recorder, score maker and more.
 
-- **Available now:** Android, Linux, Windows, and macOS.
-- **Coming soon:**  Web preview (features that need microphone permission may not work on the web)
+- **Available now:** Android, Linux, Windows, and macOS, with a Web Demo (Only The Metronome Is Available In The Web Demo.)
 
 BrimKit Website: Press [Here](https://daniel-pow.github.io/BrimKit-App)
+
+
+BrimKit Web Demo: Press [Here](https://daniel-pow.github.io/BrimKit)
 
 
 GitHub Daniel-Pow/BrimKit: Press [Here](https://github.com/Daniel-Pow/BrimKit)
